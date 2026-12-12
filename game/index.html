@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOONLADDER — every card you play becomes a rung</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2B2118;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  }
+  #wrap {
+    width: min(1280px, 100vw);
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1280 / 800;
+    background: #FFF1D6;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+    cursor: pointer;
+  }
+  #hint {
+    color: #FFF1D6;
+    text-align: center;
+    padding: 10px 12px 16px;
+    font-size: 15px;
+  }
+  #hint b { color: #F2B705; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="hint">
+    <b>MOONLADDER</b> · every card you play becomes a rung ·
+    bank the climb at double before the wind saws it down ·
+    click cards or press <b>1-5</b>, <b>Q/W/E</b> choose,
+    <b>B</b> bank, <b>Space</b> end turn, <b>T</b> tool, <b>M</b> mute
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
